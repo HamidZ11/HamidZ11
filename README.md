@@ -33,6 +33,4 @@ Developer tool that detects when third-party API changes affect a codebase, iden
 
 ## Links
 
-Portfolio: [https://hamidaziz.com](https://hamidaziz.com)
-
 LinkedIn: [https://www.linkedin.com/in/hamid-aziz-05858a33b](https://www.linkedin.com/in/hamid-aziz-05858a33b)
