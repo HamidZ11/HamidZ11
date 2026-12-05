@@ -4,7 +4,7 @@ I am a Third (final)-year Software Engineering student at the University of Salf
 
 ## Currently
 
-- Building full-stack applications with Next.js, React, TypeScript, FastAPI and PostgreSQL
+- Learning AWS and cloud fundamentals
 - Looking for a job (graduate roles/internships, I'm graduating summer 2027)
 - Strengthening software engineering fundamentals and system design , grinding neetcode & learning how systems actually work
 
@@ -14,7 +14,7 @@ I am a Third (final)-year Software Engineering student at the University of Salf
 
 Machine learning platform for forecasting UK electricity demand using historical NESO data. Includes a FastAPI backend, forecasting pipeline, SHAP explainability, scenario simulation and an interactive analytics dashboard.
 
-**Stack:** Next.js · TypeScript · FastAPI · Python · scikit-learn · XGBoost
+**Stack:** Next.js · TypeScript · FastAPI · Python · scikit-learn
 
 
 ### [Patchwork](https://github.com/HamidZ11/patchwork)
