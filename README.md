@@ -6,7 +6,7 @@ I am a Third (final)-year Software Engineering student at the University of Salf
 
 - Learning AWS and cloud fundamentals
 - Looking for a job (graduate roles/internships, I'm graduating summer 2027)
-- Strengthening software engineering fundamentals and system design , grinding neetcode & learning how systems actually work
+- Strengthening software engineering fundamentals and system design , grinding neetcode & learning how systems work
 
 ## Featured Projects
 
